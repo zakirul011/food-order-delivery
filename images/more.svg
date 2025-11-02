@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Icon_-_More_Background_Mask_" data-name="Icon - More (Background/Mask)" width="24" height="24" transform="translate(24 0) rotate(90)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Icon_-_More" data-name="Icon - More" transform="translate(0 0)">
+    <rect id="Icon_-_More_Background_Mask_2" data-name="Icon - More (Background/Mask)" width="24" height="24" transform="translate(24 0) rotate(90)" fill="none"/>
+    <g id="Icon_-_More-2" data-name="Icon - More" clip-path="url(#clip-path)">
+      <path id="Vector_3" data-name="Vector  3" d="M2,0A2,2,0,1,1,0,2,2,2,0,0,1,2,0Z" transform="translate(14 10) rotate(90)" fill="#292b3a"/>
+      <path id="Vector_2" data-name="Vector  2" d="M2,0A2,2,0,1,1,0,2,2,2,0,0,1,2,0Z" transform="translate(14 17) rotate(90)" fill="#292b3a"/>
+      <path id="Vector_1" data-name="Vector  1" d="M2,0A2,2,0,1,1,0,2,2,2,0,0,1,2,0Z" transform="translate(14 3) rotate(90)" fill="#292b3a"/>
+    </g>
+  </g>
+</svg>

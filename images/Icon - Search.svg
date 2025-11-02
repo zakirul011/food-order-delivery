@@ -1,0 +1,12 @@
+<svg id="Icon_-_Search" data-name="Icon - Search" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24" height="24" viewBox="0 0 24 24">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Icon_-_Search_Background_Mask_" data-name="Icon - Search (Background/Mask)" width="24" height="24" rx="12" fill="none"/>
+    </clipPath>
+  </defs>
+  <rect id="Icon_-_Search_Background_Mask_2" data-name="Icon - Search (Background/Mask)" width="24" height="24" rx="12" fill="none"/>
+  <g id="Icon_-_Search-2" data-name="Icon - Search" clip-path="url(#clip-path)">
+    <path id="Vector_2" data-name="Vector 2" d="M6.75,13.5A6.75,6.75,0,1,1,13.5,6.75,6.75,6.75,0,0,1,6.75,13.5Z" transform="translate(3.75 3.75)" fill="none" stroke="#323f4b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="0 0"/>
+    <path id="Vector_1" data-name="Vector 1" d="M2.25,2.25,0,0" transform="translate(17.25 17.25)" fill="none" stroke="#323f4b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" stroke-dasharray="0 0"/>
+  </g>
+</svg>

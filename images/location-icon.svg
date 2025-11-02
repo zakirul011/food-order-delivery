@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="21.46" height="28" viewBox="0 0 21.46 28">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_1" data-name="Rectangle 1" width="21.46" height="28" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="location-icon" clip-path="url(#clip-path)">
+    <path id="Path_1" data-name="Path 1" d="M10.73,0A10.742,10.742,0,0,0,0,10.729C0,16.29,8.787,25.908,9.789,26.986L10.73,28l.941-1.014c1-1.078,9.789-10.7,9.789-16.257A10.742,10.742,0,0,0,10.73,0m0,24.191C7.806,20.858,2.571,14.177,2.571,10.729a8.16,8.16,0,0,1,16.32,0c0,3.448-5.235,10.128-8.16,13.462" transform="translate(0 0)" fill="#fff"/>
+    <path id="Path_2" data-name="Path 2" d="M12.479,6.86a5.027,5.027,0,1,0,5.027,5.027A5.033,5.033,0,0,0,12.479,6.86m0,7.484a2.457,2.457,0,1,1,2.457-2.457,2.459,2.459,0,0,1-2.457,2.457" transform="translate(-1.749 -1.61)" fill="#fff"/>
+  </g>
+</svg>

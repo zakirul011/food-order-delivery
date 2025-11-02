@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Icon_-_Bag_Background_Mask_" data-name="Icon - Bag (Background/Mask)" width="32" height="32" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="icon-bag" clip-path="url(#clip-path)">
+    <path id="Vector" d="M6.5,24c-2.482,0-4.211-.608-5.288-1.859S-.229,19.009.14,16.556l.9-6.979c.59-3.2,2.75-4.319,4.423-4.319A5.874,5.874,0,0,1,11.3,0h.024a5.879,5.879,0,0,1,5.837,5.257h.086c1.679,0,3.721,1.115,4.41,4.243l.913,7.073A6.544,6.544,0,0,1,21.354,22a6.609,6.609,0,0,1-5.185,2Z" transform="translate(5 4)" fill="#1f2933"/>
+  </g>
+</svg>

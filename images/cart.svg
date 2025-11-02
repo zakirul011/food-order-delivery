@@ -1,0 +1,11 @@
+<svg id="cart" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="16" height="16" viewBox="0 0 16 16">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Icon_-_Buy_Background_Mask_" data-name="Icon - Buy (Background/Mask)" width="16" height="16" fill="none"/>
+    </clipPath>
+  </defs>
+  <rect id="Icon_-_Buy_Background_Mask_2" data-name="Icon - Buy (Background/Mask)" width="16" height="16" fill="none"/>
+  <g id="Icon_-_Buy" data-name="Icon - Buy" clip-path="url(#clip-path)">
+    <path id="Vector" d="M10.094,12.163a.863.863,0,1,1,.862.864A.863.863,0,0,1,10.094,12.163Zm-7.52,0a.863.863,0,1,1,.863.864A.864.864,0,0,1,2.573,12.163ZM3.723,9.99A1.708,1.708,0,0,1,2.03,8.429L1.42,1.166.415.993A.5.5,0,0,1,.007.414.507.507,0,0,1,.585.006l1.387.24A.5.5,0,0,1,2.385.7l.157,1.868h9.594a1.393,1.393,0,0,1,1.183,1.58l-.632,4.372A1.709,1.709,0,0,1,11,9.99Z" transform="translate(1.593 2)" fill="#fff"/>
+  </g>
+</svg>

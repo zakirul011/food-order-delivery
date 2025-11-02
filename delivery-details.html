@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Food Order Delivery</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta name="description" content="Site description will be here" />
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/owl.carousel.min.css" />
+    <link href="css/fontAwesome5Pro.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/nice-select.css" />
+    <link rel="stylesheet" href="css/jquery.nice-number.min.css" />
+    <link rel="stylesheet" href="css/default-edit.css" />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <link rel="stylesheet" type="text/css" href="css/responsive.css" />
+    <!--End ALL STYLESHEET -->
+  </head>
+
+  <body>
+    <!-- preloader -->
+    <div id="preloader"></div>
+    <!-- preloader-end -->
+
+    <!-- main-wrap -->
+    <div class="main-wrap has-bottomItem">
+      <!-- offcanvas-start -->
+      <div class="offcanvas-wrapper">
+        <!-- offcamvas-header -->
+        <div class="offcanvas-head">
+          <a class="off-logo" href="index.html">
+            <img src="images/logo.svg" alt="">
+          </a>
+
+          <button type="button" class="btn-cls"><img src="images/cls.png" alt=""></button>
+        </div>
+        <!-- offcamvas-header-end -->
+
+        <!-- offcanvas-menu -->
+        <div class="offcanvas-menu">
+          <ul>
+            <li>
+              <a href="sing-in-up.html">
+                <span><img src="images/lock.svg" alt=""></span>
+                Login
+              </a>
+            </li>
+            <li>
+              <a href="sign.html">
+                <span><img src="images/pencil.svg" alt=""></span>
+                Sign Up
+              </a>
+            </li>
+            <li>
+              <a href="add-new-address.html">
+                <span><img src="images/map.svg" alt=""></span>
+                Addresses
+              </a>
+            </li>
+            <li>
+              <a href="your-cart.html">
+                <span><img src="images/order.svg" alt=""></span>
+                Orders
+              </a>
+            </li>
+          </ul>
+        </div>
+        <!-- offcanvas-menu-end -->
+
+        <!-- offcanvas-social -->
+        <div class="offcanvas-social">
+          <a href="">
+            <img src="images/instagram.svg" alt="">
+          </a>
+        </div>
+        <!-- offcanvas-social-end -->
+
+      </div>
+      <div class="offcanvas-overlay"></div>
+      <!-- offcanvas-start-end -->
+
+      <!-- header-section -->
+      <header class="header-section">
+        <div class="container">
+          <div class="header-section__inner">
+            <a
+              href="index.html"
+              class="icon-btn d-flex align-items-center justify-content-center"
+            >
+              <img src="images/icon-arrow-left.svg" alt="" />
+            </a>
+            <a href="index.html" class="logo"> Delivery Details </a>
+            <a
+              href="#"
+              class="icon-btn d-flex align-items-center justify-content-center"
+            >
+              <img src="images/more.svg" alt="" />
+            </a>
+          </div>
+        </div>
+      </header>
+      <!--End header-section -->
+
+      <!-- main -->
+      <main>
+        <!-- delivery-details -->
+        <div class="delivery-details_wrap">
+          <div class="container">
+            <div class="single-input-x position-relative" style="z-index: 20">
+              <div class="input-x-outer">
+                <div class="icon-left">
+                  <img src="images/location-icon.svg" alt="" />
+                </div>
+                <select class="input-x input-x--txt-dark nice-select">
+                  <option>Home (Ardiya)</option>
+                  <option>One</option>
+                  <option>Option</option>
+                </select>
+              </div>
+            </div>
+
+            <a href="add-new-address.html" class="new-button"
+              >Add New Address</a
+            >
+
+            <div class="single-input-x">
+              <div class="input-x-outer">
+                <div class="icon-left">
+                  <img src="images/icon-time.svg" alt="" />
+                </div>
+                <span class="right-text">Schedule</span>
+                <input
+                  type="text"
+                  class="input-x input-x--txt-dark"
+                  value="Now"
+                  readonly
+                />
+              </div>
+            </div>
+
+            <!-- delivery-time -->
+            <div class="deliveryTime mb-3">
+              <div class="deliveryTime-left">
+                <img src="images/delivery.svg" alt="" />
+                <span>Estimated delivery time:</span>
+              </div>
+              <div class="deliveryTime-right">
+                <span>30 mins</span>
+              </div>
+            </div>
+            <!-- delivery-time-end -->
+
+            <div class="delivery-map mb-3">
+              <img src="images/delevery-map.svg" alt="" class="map-img" />
+            </div>
+
+            <div class="single-input-x">
+              <div class="input-x-outer">
+                <textarea
+                  class="input-x input-x-big"
+                  rows="2"
+                  placeholder="Special Instructions (Optional)"
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="single-input-x">
+              <div class="input-x-outer">
+                <a href="#" class="right-sm-enter-btn">Apply</a>
+                <input type="text" class="input-x" placeholder="Coupon Code" />
+              </div>
+            </div>
+
+            <label class="form-label mt-2 text-left fw-600"
+              >Tip the Driver</label
+            >
+            <div class="box-selects-wrap">
+              <label class="box-select box-select--with-bg">
+                <input type="radio" class="input d-none" name="address-type" />
+                <div class="bg"></div>
+                <div class="selected-check">
+                  <i class="fal fa-check"></i>
+                </div>
+                <div class="icon">
+                  <img src="images/currency.svg" alt="" />
+                </div>
+                <p class="mb-0">KWD 0.250</p>
+              </label>
+              <label class="box-select box-select--with-bg">
+                <input type="radio" class="input d-none" name="address-type" />
+                <div class="bg"></div>
+                <div class="selected-check">
+                  <i class="fal fa-check"></i>
+                </div>
+                <div class="icon">
+                  <img src="images/currency.svg" alt="" />
+                </div>
+                <p class="mb-0">KWD 0.500</p>
+              </label>
+              <label class="box-select box-select--with-bg">
+                <input type="radio" class="input d-none" name="address-type" />
+                <div class="bg"></div>
+                <div class="selected-check">
+                  <i class="fal fa-check"></i>
+                </div>
+                <div class="icon">
+                  <img src="images/currency.svg" alt="" />
+                </div>
+                <p class="mb-0">KWD 1.000</p>
+              </label>
+            </div>
+
+            <label class="form-label mt-2 text-left fw-600 mb-1"
+              >Order summary</label
+            >
+            <div class="sum-table mb-3">
+              <table>
+                <tbody>
+                  <tr>
+                    <td>Item(s) Total</td>
+                    <td>KWD 23.370</td>
+                  </tr>
+                  <tr>
+                    <td>Tip</td>
+                    <td>KWD 0.250</td>
+                  </tr>
+                  <tr>
+                    <td>Discount</td>
+                    <td>KWD -1.000</td>
+                  </tr>
+                  <tr>
+                    <td>Delivery Cost</td>
+                    <td>KWD 1.000</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td>Order Total</td>
+                    <td>KWD 23.620</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+
+            <a href="delivery-summery.html" class="btn btn-primary w-100"
+              >Checkout</a
+            >
+          </div>
+        </div>
+        <!-- delivery-details-end -->
+      </main>
+      <!-- main end -->
+    </div>
+    <!-- main-wrap -->
+
+    <!-- js -->
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery.nice-select.min.js"></script>
+    <script src="js/jquery.nice-number.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+    <!-- End All Js -->
+  </body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Food Order Delivery</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta name="description" content="Site description will be here" />
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="css/owl.carousel.min.css" />
+    <link href="css/fontAwesome5Pro.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/nice-select.css" />
+    <link rel="stylesheet" href="css/jquery.nice-number.min.css" />
+    <link rel="stylesheet" href="css/default-edit.css" />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <link rel="stylesheet" type="text/css" href="css/responsive.css" />
+    <!--End ALL STYLESHEET -->
+  </head>
+
+  <body>
+    <!-- preloader -->
+    <div id="preloader"></div>
+    <!-- preloader-end -->
+
+    <!-- main-wrap -->
+    <div class="main-wrap has-bottomItem">
+      <!-- offcanvas-start -->
+      <div class="offcanvas-wrapper">
+        <!-- offcamvas-header -->
+        <div class="offcanvas-head">
+          <a class="off-logo" href="index.html">
+            <img src="images/logo.svg" alt="">
+          </a>
+
+          <button type="button" class="btn-cls"><img src="images/cls.png" alt=""></button>
+        </div>
+        <!-- offcamvas-header-end -->
+
+        <!-- offcanvas-menu -->
+        <div class="offcanvas-menu">
+          <ul>
+            <li>
+              <a href="sing-in-up.html">
+                <span><img src="images/lock.svg" alt=""></span>
+                Login
+              </a>
+            </li>
+            <li>
+              <a href="sign.html">
+                <span><img src="images/pencil.svg" alt=""></span>
+                Sign Up
+              </a>
+            </li>
+            <li>
+              <a href="add-new-address.html">
+                <span><img src="images/map.svg" alt=""></span>
+                Addresses
+              </a>
+            </li>
+            <li>
+              <a href="your-cart.html">
+                <span><img src="images/order.svg" alt=""></span>
+                Orders
+              </a>
+            </li>
+          </ul>
+        </div>
+        <!-- offcanvas-menu-end -->
+
+        <!-- offcanvas-social -->
+        <div class="offcanvas-social">
+          <a href="">
+            <img src="images/instagram.svg" alt="">
+          </a>
+        </div>
+        <!-- offcanvas-social-end -->
+
+      </div>
+      <div class="offcanvas-overlay"></div>
+      <!-- offcanvas-start-end -->
+
+      <!-- header-section -->
+      <header class="header-section">
+        <div class="container">
+          <div class="header-section__inner">
+            <a
+              href="delivery-details.html"
+              class="icon-btn d-flex align-items-center justify-content-center"
+            >
+              <img src="images/icon-arrow-left.svg" alt="" />
+            </a>
+            <a href="index.html" class="logo"> Delivery summery </a>
+            <a
+              href="#"
+              class="icon-btn d-flex align-items-center justify-content-center"
+            >
+              <img src="images/more.svg" alt="" />
+            </a>
+          </div>
+        </div>
+      </header>
+      <!--End header-section -->
+
+      <!-- main -->
+      <main>
+        <!-- delivery-details -->
+        <div class="delivery-details_wrap">
+          <div class="container">
+            <div class="deliver-to">
+              <h3>Deliver to</h3>
+              <a class="a" href="#">
+                <div class="icon">
+                  <img src="images/locatioin-ass.svg" alt="" />
+                </div>
+                <span class="txt">Ardiya, Block 6</span>
+              </a>
+              <a class="a mb-0" href="#">
+                <div class="icon">
+                  <img src="images/time-ass.svg" alt="" />
+                </div>
+                <span class="txt">6.30 am - 7.00 am</span>
+              </a>
+            </div>
+
+            <label
+              class="form-label payment-title mt-2 mb-3 text-left fw-600 mb-1"
+              >Payment details</label
+            >
+            <div class="sum-table sum table--payment mb-3">
+              <table>
+                <tbody>
+                  <tr>
+                    <td>Item(s) Total</td>
+                    <td>KWD <span class="fw-700">23.370</span></td>
+                  </tr>
+                  <tr>
+                    <td>Delivery Fee</td>
+                    <td>KWD <span class="fw-700">1.000</span></td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td>Total Payment</td>
+                    <td>
+                      <span class="fw-400">KWD</span>
+                      <span class="fw-700">24.370</span>
+                    </td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+
+            <label class="form-label mt-3 mb-3 text-left fw-600 ms-2"
+              >Payment method</label
+            >
+            <div class="box-selects-wrap gap-2 px-3">
+              <label class="box-select">
+                <input
+                  type="radio"
+                  class="input d-none"
+                  name="address-type"
+                  checked
+                />
+                <div class="bg"></div>
+                <div class="selected-check">
+                  <i class="fal fa-check"></i>
+                </div>
+                <div class="icon">
+                  <img src="images/knet.svg" alt="" />
+                </div>
+                <p class="mb-0">KNET</p>
+              </label>
+              <label class="box-select">
+                <input type="radio" class="input d-none" name="address-type" />
+                <div class="bg"></div>
+                <div class="selected-check">
+                  <i class="fal fa-check"></i>
+                </div>
+                <div class="icon">
+                  <img src="images/apple-pay.svg" alt="" />
+                </div>
+                <p class="mb-0">Apple Pay</p>
+              </label>
+              <label class="box-select">
+                <input type="radio" class="input d-none" name="address-type" />
+                <div class="bg"></div>
+                <div class="selected-check">
+                  <i class="fal fa-check"></i>
+                </div>
+                <div class="icon">
+                  <img src="images/credit-card.svg" alt="" />
+                </div>
+                <p class="mb-0">Credit Card</p>
+              </label>
+            </div>
+
+            <a href="" class="btn btn-primary w-100 mt-3">Pay Now</a>
+          </div>
+        </div>
+        <!-- delivery-details-end -->
+      </main>
+      <!-- main end -->
+    </div>
+    <!-- main-wrap -->
+
+    <!-- js -->
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery.nice-select.min.js"></script>
+    <script src="js/jquery.nice-number.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/main.js"></script>
+    <!-- End All Js -->
+  </body>
+</html>
